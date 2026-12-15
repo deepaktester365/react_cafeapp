@@ -1,18 +1,22 @@
 {
   "files": {
-    "main.css": "/static/css/main.44dcd80d.css",
-    "main.js": "/static/js/main.08cacd8b.js",
+    "main.css": "/static/css/main.61a70349.css",
+    "main.js": "/static/js/main.1632456d.js",
     "static/js/453.51a0001f.chunk.js": "/static/js/453.51a0001f.chunk.js",
     "static/media/logo.png": "/static/media/logo.95267d556e70f934378e.png",
     "static/media/bootstrap-icons.woff?": "/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
     "static/media/bootstrap-icons.woff2?": "/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "static/media/lora-latin-700-normal.woff2": "/static/media/lora-latin-700-normal.225aaeed8dd959591b8c.woff2",
+    "static/media/work-sans-latin-700-normal.woff2": "/static/media/work-sans-latin-700-normal.41e4a438a2985210cb28.woff2",
+    "static/media/roboto-slab-latin-700-normal.woff2": "/static/media/roboto-slab-latin-700-normal.e8bee587ab687b5f0452.woff2",
+    "static/media/oswald-latin-700-normal.woff2": "/static/media/oswald-latin-700-normal.ee6b0133e544205bb678.woff2",
     "index.html": "/index.html",
-    "main.44dcd80d.css.map": "/static/css/main.44dcd80d.css.map",
-    "main.08cacd8b.js.map": "/static/js/main.08cacd8b.js.map",
+    "main.61a70349.css.map": "/static/css/main.61a70349.css.map",
+    "main.1632456d.js.map": "/static/js/main.1632456d.js.map",
     "453.51a0001f.chunk.js.map": "/static/js/453.51a0001f.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.44dcd80d.css",
-    "static/js/main.08cacd8b.js"
+    "static/css/main.61a70349.css",
+    "static/js/main.1632456d.js"
   ]
 }
